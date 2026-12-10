@@ -33,11 +33,12 @@ jobs:
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@v3
-
-      - name: Install Android SDK packages
-        run: sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
         with:
           packages: platform-tools
+      - name: Install Android SDK packages
+        run: sdkmanager "platform-tools" "platforms;android-35" "build-tools;35.0.0"
+        
+          
       - name: Extract Chiyadm source archive
         run: |
           test -f Chiyadm_Source_v34.zip
